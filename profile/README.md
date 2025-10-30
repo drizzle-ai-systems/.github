@@ -11,12 +11,10 @@
 > Use our ready-to-go [pre-built blueprints](https://drizzle.systems/) for:
 >
 > ✅ Production-ready AI infrastructure in your cloud, managed by our experts in days, not months<br/>
-> ✅ Backed by our fanatical support<br/>
-> ✅ So good, we offer a money-back guarantee<br/>
+> ✅ Maintained end-to-end by our experts who does this everyday<br/>
+> ✅ We partner with your team in our proven plan-deploy-operate process <br/>
 >
-> [![Request Quote](https://img.shields.io/badge/Request_Quote-success.svg?style=for-the-badge)](https://drizzle.systems/contact/)
->
-> 
+> [![Talk to Us](https://img.shields.io/badge/Request_Quote-success.svg?style=for-the-badge)](https://drizzle.systems/contact/)
 >
 > <details>
 >   <summary><strong>💡 Learn More about Drizzle AI Systems</strong></summary>
